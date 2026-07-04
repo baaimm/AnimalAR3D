@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<QCARConfig>
+  <Tracking>
+    <ImageTarget name="card-ular" size="1.000000 1.499471" />
+    <ImageTarget name="card-tapir" size="1.000000 1.499471" />
+    <ImageTarget name="card-siamang" size="1.000000 1.499471" />
+    <ImageTarget name="card-monyet" size="1.000000 1.499471" />
+    <ImageTarget name="card-harimau" size="1.000000 1.499471" />
+    <ImageTarget name="card-gajah" size="1.000000 1.499471" />
+    <ImageTarget name="card-beruang" size="1.000000 1.499471" />
+    <ImageTarget name="card-babihutan" size="1.000000 1.499471" />
+  </Tracking>
+</QCARConfig>

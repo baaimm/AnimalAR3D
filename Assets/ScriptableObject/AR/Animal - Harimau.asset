@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4be4d38fdfb7c5749b26e6443bafc551, type: 3}
+  m_Name: Animal - Harimau
+  m_EditorClassIdentifier: 
+  strDescMakanan: Harimau Sumatera adalah karnivora besar yang langka, aktif berburu
+    pada malam hari.
+  strDescInformasi: "\u2022 Makanan: Rusa, babi hutan, trenggiling, dan hewan mamalia
+    lainnya.\r\n\u2022 Tempat hidup: Hutan hujan tropis, hutan rawa, dan pegunungan.\r"
+  sfxSuara: {fileID: 8300000, guid: 78364cdb9e0b9b2418dd08db08de94e0, type: 3}
+  sfxSuaraPanjang: {fileID: 8300000, guid: e2e8bc6b38540b9489b1c43305f2979c, type: 3}

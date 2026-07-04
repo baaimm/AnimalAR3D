@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4be4d38fdfb7c5749b26e6443bafc551, type: 3}
+  m_Name: Animal - Monyet
+  m_EditorClassIdentifier: 
+  strDescMakanan: Monyet adalah hewan cerdas dan sosial, hidup berkelompok dan aktif
+    di siang hari.
+  strDescInformasi: "\u2022 Makanan: Buah, daun, bunga, serangga, dan biji-bijian.\r\n\u2022
+    Tempat hidup: Hutan tropis, mangrove, dan daerah pegunungan.\r"
+  sfxSuara: {fileID: 8300000, guid: 36380fbc64b2f6a45836eadbe15fb80a, type: 3}
+  sfxSuaraPanjang: {fileID: 8300000, guid: 36380fbc64b2f6a45836eadbe15fb80a, type: 3}
